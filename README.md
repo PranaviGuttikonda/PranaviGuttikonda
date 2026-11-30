@@ -1,6 +1,6 @@
 ### Hi there! 👋
 
-I'm [Pranavi](https://pranaviguttikonda.vercel.app), a software engineer in Boston working on backend and distributed systems.
+I'm [Pranavi](https://pranaviguttikonda.vercel.app), a software engineer and grad student in Boston working on backend and distributed systems.
 
 I'm currently doing my MS in Computer Science at Northeastern University. Previously, I was a backend developer at GoQuant, and before that I was at DeepEdge and Isaksai.
 
